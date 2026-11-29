@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아이디어 제안 | KNUE SPACE IDEA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="container header-inner">
+        <a class="logo" href="index.html">KNUE <span>SPACE IDEA</span></a>
+        <button id="menuBtn" class="menu-btn" type="button">☰</button>
+        <nav id="navMenu">
+            <a href="index.html">HOME</a>
+            <a href="index.html#ideas">IDEAS</a>
+            <a class="active" href="suggest.html">아이디어 제안</a>
+            <button id="darkBtn" class="dark-btn" type="button">다크모드</button>
+        </nav>
+    </div>
+</header>
+
+<main class="suggest-page">
+    <div class="container">
+        <div class="detail-heading">
+            <p class="eyebrow green">YOUR IDEA MATTERS</p>
+            <h1>여러분의 생각을 들려주세요.</h1>
+            <p>교수회관 1층에 새로운 공간이 생긴다면 어떤 모습이 좋을까요? 여러분의 선택과 아이디어를 자유롭게 들려주세요.</p>
+        </div>
+
+        <div class="form-card">
+            <section class="survey-section">
+                <p class="survey-number">QUESTION 01</p>
+                <h2>가장 선호하는 사업은 무엇인가요?</h2>
+                <p class="survey-help">교수회관 1층에 다음 시설 중 하나가 입점한다면 가장 마음에 드는 곳을 선택해주세요.</p>
+                <div class="survey-options">
+                    <label class="survey-option"><input type="radio" name="favorite" value="메가커피" checked><span><strong>메가커피</strong><small>가성비 좋은 캠퍼스 카페</small></span></label>
+                    <label class="survey-option"><input type="radio" name="favorite" value="인생네컷"><span><strong>인생네컷</strong><small>친구들과 추억을 남기는 무인 사진관</small></span></label>
+                    <label class="survey-option"><input type="radio" name="favorite" value="무인 공간 대여 시설"><span><strong>무인 공간 대여 시설</strong><small>공부·모임·회의를 위한 독립 공간</small></span></label>
+                    <label class="survey-option"><input type="radio" name="favorite" value="예비교사 메이커 스테이션"><span><strong>예비교사 메이커 스테이션</strong><small>수업자료와 교구 제작을 돕는 공간</small></span></label>
+                </div>
+            </section>
+
+            <section class="survey-section">
+                <p class="survey-number">QUESTION 02</p>
+                <h2>선택한 시설을 얼마나 자주 이용할 것 같나요?</h2>
+                <div class="survey-options compact-options">
+                    <label class="survey-option"><input type="radio" name="frequency" value="거의 매일"><span><strong>거의 매일</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="frequency" value="주 2~3회" checked><span><strong>주 2~3회</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="frequency" value="월 1~2회"><span><strong>월 1~2회</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="frequency" value="거의 이용하지 않을 것 같다"><span><strong>거의 이용하지 않을 것 같다</strong></span></label>
+                </div>
+            </section>
+
+            <section class="survey-section">
+                <p class="survey-number">QUESTION 03</p>
+                <h2>해당 시설을 선택한 가장 큰 이유는 무엇인가요?</h2>
+                <div class="survey-options compact-options">
+                    <label class="survey-option"><input type="radio" name="reason" value="교내에서 이용할 수 있어서" checked><span><strong>교내에서 이용할 수 있어서</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="reason" value="학교생활에 필요한 시설이라서"><span><strong>학교생활에 필요한 시설이라서</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="reason" value="가격이 합리적일 것 같아서"><span><strong>가격이 합리적일 것 같아서</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="reason" value="기존에 없던 새로운 시설이라서"><span><strong>기존에 없던 새로운 시설이라서</strong></span></label>
+                    <label class="survey-option"><input type="radio" name="reason" value="기타"><span><strong>기타</strong></span></label>
+                </div>
+            </section>
+
+            <section class="survey-section">
+                <p class="survey-number">QUESTION 04</p>
+                <h2>새롭게 제안하고 싶은 사업 아이디어가 있나요?</h2>
+                <p class="survey-help">위의 네 가지 외에도 교수회관 1층에 들어왔으면 하는 사업이나 시설을 자유롭게 제안해주세요.</p>
+                <label class="input-label" for="ideaTitle">제안하는 아이디어</label>
+                <input id="ideaTitle" type="text" maxlength="60" placeholder="예: 작은 베이커리, 보드게임 공간 등">
+                <label class="input-label" for="ideaText">제안 이유와 기대하는 점</label>
+                <textarea id="ideaText" maxlength="300" rows="5" placeholder="어떤 공간을 원하는지, 왜 필요한지 적어주세요."></textarea>
+                <div class="text-count"><span id="textCount">0</span> / 300자</div>
+            </section>
+
+            <section class="survey-section last-survey-section">
+                <p class="survey-number">QUESTION 05</p>
+                <h2>추가로 전하고 싶은 의견이 있나요?</h2>
+                <p class="survey-help">기대하는 점이나 걱정되는 점 등 교수회관 1층의 새로운 활용 방안에 대한 의견을 자유롭게 작성해주세요.</p>
+                <textarea id="extraOpinion" maxlength="300" rows="4" placeholder="여러분의 의견을 들려주세요."></textarea>
+                <div class="text-count"><span id="extraCount">0</span> / 300자</div>
+            </section>
+
+            <button id="submitIdea" class="button button-green submit-survey" type="button">의견 제출하기</button>
+
+            <div id="ideaPreview" class="preview-box hidden">
+                <h2>참여해주셔서 감사합니다!</h2>
+                <p class="preview-intro">작성한 응답을 확인해보세요.</p>
+                <div class="response-summary">
+                    <p><strong>가장 선호하는 사업</strong><span id="previewFavorite"></span></p>
+                    <p><strong>예상 이용 빈도</strong><span id="previewFrequency"></span></p>
+                    <p><strong>선택 이유</strong><span id="previewReason"></span></p>
+                    <p><strong>새로운 아이디어</strong><span id="previewTitle"></span></p>
+                    <p><strong>제안 이유와 기대</strong><span id="previewText"></span></p>
+                    <p><strong>추가 의견</strong><span id="previewExtra"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            <a class="logo footer-logo" href="index.html">KNUE <span>SPACE IDEA</span></a>
+            <p>한국교원대학교 교수회관 1층 공간 활용 아이디어 프로젝트</p>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">HOME</a>
+            <a href="index.html#ideas">IDEAS</a>
+            <a href="https://github.com/your-id/knue-space-idea" target="_blank" rel="noopener">GitHub 저장소 (배포 전 수정)</a>
+        </div>
+        <p class="copyright">한국교원대학교 교수회관 1층의 새로운 가능성을 함께 고민합니다.</p>
+    </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
